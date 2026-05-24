@@ -1,0 +1,19 @@
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.card {
+    transition: transform 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.progress-bar {
+    transition: width 0.5s ease;
+}
+.btn {
+    border-radius: 50px;
+}
+textarea {
+    resize: vertical;
+    border-radius: 20px;
+}
